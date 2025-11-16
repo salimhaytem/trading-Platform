@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TradePro - Plateforme de Trading Professionnelle</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <i class="fas fa-chart-line"></i>
+                    <span>TradePro</span>
+                </div>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#home" class="nav-link active">Accueil</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#features" class="nav-link">Fonctionnalités</a></li>
+                    <li><a href="#trading" class="nav-link">Marchés</a></li>
+                    <li><a href="#testimonials" class="nav-link">Témoignages</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="nav-buttons">
+                    <button class="btn btn-outline">Connexion</button>
+                    <button class="btn btn-primary">Commencer</button>
+                </div>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-background">
+            <div class="hero-overlay"></div>
+            <div class="animated-bg">
+                <div class="chart-line"></div>
+                <div class="chart-line"></div>
+                <div class="chart-line"></div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div class="badge">
+                        <i class="fas fa-shield-alt"></i>
+                        Plateforme Sécurisée et Régulée
+                    </div>
+                    <h1 class="hero-title">
+                        Tradez avec <span class="gradient-text">Confiance</span> et <span class="gradient-text">Intelligence</span>
+                    </h1>
+                    <p class="hero-description">
+                        Accédez aux marchés financiers mondiaux avec notre plateforme de trading de pointe. 
+                        Outils professionnels, analyses en temps réel et support 24/7.
+                    </p>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <h3 class="stat-number" data-target="50000">0</h3>
+                            <p class="stat-label">Traders Actifs</p>
+                        </div>
+                        <div class="stat">
+                            <h3 class="stat-number" data-target="2500000">0</h3>
+                            <p class="stat-label">Transactions/Jour</p>
+                        </div>
+                        <div class="stat">
+                            <h3 class="stat-number" data-target="150">0</h3>
+                            <p class="stat-label">Pays Couverts</p>
+                        </div>
+                    </div>
+                    <div class="hero-buttons">
+                        <button class="btn btn-primary btn-lg">
+                            <i class="fas fa-rocket"></i>
+                            Ouvrir un Compte
+                        </button>
+                        <button class="btn btn-outline btn-lg">
+                            <i class="fas fa-play-circle"></i>
+                            Démo Gratuite
+                        </button>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="floating-card card-1">
+                        <div class="card-icon green">
+                            <i class="fas fa-arrow-trend-up"></i>
+                        </div>
+                        <div class="card-content">
+                            <span class="card-label">EUR/USD</span>
+                            <span class="card-value green">+2.45%</span>
+                        </div>
+                    </div>
+                    <div class="floating-card card-2">
+                        <div class="card-icon blue">
+                            <i class="fas fa-bitcoin-sign"></i>
+                        </div>
+                        <div class="card-content">
+                            <span class="card-label">BTC/USD</span>
+                            <span class="card-value blue">$64,328</span>
+                        </div>
+                    </div>
+                    <div class="floating-card card-3">
+                        <div class="card-icon purple">
+                            <i class="fas fa-chart-pie"></i>
+                        </div>
+                        <div class="card-content">
+                            <span class="card-label">Portfolio</span>
+                            <span class="card-value purple">+15.8%</span>
+                        </div>
+                    </div>
+                    <div class="chart-container">
+                        <canvas id="heroChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Nos Services de Trading</h2>
+                <p class="section-subtitle">Des solutions professionnelles pour tous les types de traders</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-chart-candlestick"></i>
+                    </div>
+                    <h3 class="service-title">Trading Forex</h3>
+                    <p class="service-description">
+                        Accédez à plus de 60 paires de devises avec des spreads ultra-compétitifs et une exécution instantanée.
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Spreads à partir de 0.1 pips</li>
+                        <li><i class="fas fa-check"></i> Effet de levier jusqu'à 1:500</li>
+                        <li><i class="fas fa-check"></i> Trading 24/5</li>
+                    </ul>
+                    <button class="btn btn-text">En savoir plus <i class="fas fa-arrow-right"></i></button>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-coins"></i>
+                    </div>
+                    <h3 class="service-title">Crypto-monnaies</h3>
+                    <p class="service-description">
+                        Tradez Bitcoin, Ethereum et plus de 50 cryptos avec des frais réduits et une sécurité maximale.
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Plus de 50 cryptos disponibles</li>
+                        <li><i class="fas fa-check"></i> Wallets sécurisés</li>
+                        <li><i class="fas fa-check"></i> Trading 24/7</li>
+                    </ul>
+                    <button class="btn btn-text">En savoir plus <i class="fas fa-arrow-right"></i></button>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-building-columns"></i>
+                    </div>
+                    <h3 class="service-title">Actions & Indices</h3>
+                    <p class="service-description">
+                        Investissez dans les plus grandes entreprises mondiales et indices boursiers avec 0% commission.
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> 3000+ actions mondiales</li>
+                        <li><i class="fas fa-check"></i> 0% de commission</li>
+                        <li><i class="fas fa-check"></i> Dividendes inclus</li>
+                    </ul>
+                    <button class="btn btn-text">En savoir plus <i class="fas fa-arrow-right"></i></button>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-oil-can"></i>
+                    </div>
+                    <h3 class="service-title">Matières Premières</h3>
+                    <p class="service-description">
+                        Or, pétrole, argent... Diversifiez votre portefeuille avec les commodités les plus tradées.
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Or, Argent, Pétrole</li>
+                        <li><i class="fas fa-check"></i> Trading en temps réel</li>
+                        <li><i class="fas fa-check"></i> Analyses quotidiennes</li>
+                    </ul>
+                    <button class="btn btn-text">En savoir plus <i class="fas fa-arrow-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Pourquoi Choisir TradePro?</h2>
+                <p class="section-subtitle">Une plateforme conçue pour votre succès</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Exécution Ultra-Rapide</h3>
+                    <p>Ordres exécutés en moins de 0.01 seconde pour ne jamais manquer une opportunité</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-halved"></i>
+                    </div>
+                    <h3>Sécurité Maximale</h3>
+                    <p>Protection des fonds, cryptage SSL et conformité aux régulations européennes</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>IA & Analyses</h3>
+                    <p>Intelligence artificielle pour des signaux de trading et analyses prédictives</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-mobile-screen"></i>
+                    </div>
+                    <h3>Application Mobile</h3>
+                    <p>Tradez partout avec nos apps iOS et Android primées</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Formation Gratuite</h3>
+                    <p>Webinaires, tutoriels et académie de trading pour tous les niveaux</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>Support 24/7</h3>
+                    <p>Équipe d'experts disponible en permanence dans votre langue</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trading Dashboard Preview -->
+    <section class="trading-preview" id="trading">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Plateforme de Trading Avancée</h2>
+                <p class="section-subtitle">Outils professionnels pour traders exigeants</p>
+            </div>
+            <div class="dashboard-preview">
+                <div class="market-overview">
+                    <h3 class="dashboard-title">
+                        <i class="fas fa-chart-line"></i>
+                        Marchés en Direct
+                    </h3>
+                    <div class="market-list" id="marketList">
+                        <!-- Generated by JavaScript -->
+                    </div>
+                </div>
+                <div class="chart-preview">
+                    <div class="chart-header">
+                        <h3>Graphique en Temps Réel</h3>
+                        <div class="timeframe-selector">
+                            <button class="timeframe-btn active" data-timeframe="1m">1M</button>
+                            <button class="timeframe-btn" data-timeframe="5m">5M</button>
+                            <button class="timeframe-btn" data-timeframe="1h">1H</button>
+                            <button class="timeframe-btn" data-timeframe="1d">1D</button>
+                        </div>
+                    </div>
+                    <div class="chart-wrapper" style="height: 400px;">
+                        <canvas id="tradingChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Ce Que Disent Nos Traders</h2>
+                <p class="section-subtitle">Des milliers de traders nous font confiance chaque jour</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "TradePro a transformé ma façon de trader. L'interface est intuitive, les outils d'analyse sont puissants et le support client est exceptionnel."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Sophie Martin</h4>
+                            <p>Trader Professionnel</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "Enfin une plateforme qui combine simplicité et fonctionnalités avancées. Les spreads sont compétitifs et l'exécution est ultra-rapide."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Thomas Dubois</h4>
+                            <p>Day Trader</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "Je recommande TradePro à tous les traders. La formation gratuite m'a permis de débuter avec confiance et les résultats sont au rendez-vous."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Marie Laurent</h4>
+                            <p>Investisseur</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Prêt à Commencer Votre Aventure Trading?</h2>
+                <p class="cta-description">
+                    Ouvrez un compte en quelques minutes et bénéficiez d'un bonus de bienvenue de 100€
+                </p>
+                <div class="cta-buttons">
+                    <button class="btn btn-primary btn-lg">
+                        <i class="fas fa-rocket"></i>
+                        Créer un Compte Gratuit
+                    </button>
+                    <button class="btn btn-outline-white btn-lg">
+                        <i class="fas fa-download"></i>
+                        Télécharger l'App
+                    </button>
+                </div>
+                <div class="cta-trust">
+                    <div class="trust-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Inscription en 3 min</span>
+                    </div>
+                    <div class="trust-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Aucun dépôt minimum</span>
+                    </div>
+                    <div class="trust-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>100% sécurisé</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h2 class="contact-title">Contactez-Nous</h2>
+                    <p class="contact-description">
+                        Notre équipe d'experts est disponible 24/7 pour répondre à toutes vos questions
+                    </p>
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="method-content">
+                                <h4>Téléphone</h4>
+                                <p>+33 1 23 45 67 89</p>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="method-content">
+                                <h4>Email</h4>
+                                <p>support@tradepro.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i class="fas fa-location-dot"></i>
+                            </div>
+                            <div class="method-content">
+                                <h4>Adresse</h4>
+                                <p>123 Avenue des Champs-Élysées, Paris</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" class="form-input" placeholder="Nom complet" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" class="form-input" placeholder="Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" class="form-input" placeholder="Téléphone">
+                        </div>
+                        <div class="form-group">
+                            <textarea class="form-input" rows="5" placeholder="Votre message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">
+                            <i class="fas fa-paper-plane"></i>
+                            Envoyer le Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <i class="fas fa-chart-line"></i>
+                        <span>TradePro</span>
+                    </div>
+                    <p class="footer-description">
+                        Votre partenaire de confiance pour le trading en ligne. Plateforme régulée et sécurisée.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Trading Forex</a></li>
+                        <li><a href="#">Crypto-monnaies</a></li>
+                        <li><a href="#">Actions</a></li>
+                        <li><a href="#">Matières Premières</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">Support</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Centre d'Aide</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Tutoriels</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">Légal</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Conditions d'Utilisation</a></li>
+                        <li><a href="#">Politique de Confidentialité</a></li>
+                        <li><a href="#">Mentions Légales</a></li>
+                        <li><a href="#">Avertissement sur les Risques</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 TradePro. Tous droits réservés.</p>
+                <p class="risk-warning">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    Le trading comporte des risques. Ne tradez que des fonds que vous pouvez vous permettre de perdre.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
